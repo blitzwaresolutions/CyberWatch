@@ -6,3 +6,40 @@
 .brand-hero h1{font-size:clamp(1.25rem,5vw,3.5rem);margin:.1em 0;letter-spacing:-.03em}
 .brand-hero p{font-size:clamp(.65rem,1.8vw,1.15rem);margin:.15em 0}
 .brand-hero p:last-child{color:var(--accent)}
+
+/* Match the parent BWS site footer and home control. */
+footer{
+  background:#000; color:#fff; border-top:1px solid #111;
+  padding: 20px 10px 26px;
+  position: relative;
+  isolation: isolate;
+}
+footer p { margin:6px 0; }
+footer a { color:#9ecbff; }
+footer a:hover { color:#66a3ff; }
+footer{text-align:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:normal}
+footer p{color:#fff}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+.masthead>.wrap{position:relative;padding-top:3.5rem}
+.back-button {
+  position: absolute;
+  left: 12px; 
+  top: 12px;
+  font-size: 0.9rem;
+  color: #9ecbff;
+  text-decoration: none;
+  background: #0b0b0b;
+  border: 1px solid #1b1b1b;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.back-button i { margin-right: 6px; }
+.back-button:hover {
+  background: #141a22;
+  color: #cfe3ff;
+}
+.back-button{z-index:2;display:inline-flex;align-items:center;line-height:1.4}
+.back-button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.skip:focus{z-index:3}
