@@ -2,7 +2,7 @@
 
 /* Original approved CyberWatch artwork; text remains visible until the image is available. */
 .brand-hero{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;aspect-ratio:16/9;overflow:hidden;background:#07121e;border:1px solid var(--line);border-radius:.35rem;padding:1rem}
-.brand-hero::after{content:"";position:absolute;inset:0;background:url("../images/1000072026.jpg") center/contain no-repeat;pointer-events:none}
+.brand-hero::after{content:"";position:absolute;inset:0;background:url("../images/1000072026.webp") center/contain no-repeat;pointer-events:none}
 .brand-hero h1{font-size:clamp(1.25rem,5vw,3.5rem);margin:.1em 0;letter-spacing:-.03em}
 .brand-hero p{font-size:clamp(.65rem,1.8vw,1.15rem);margin:.15em 0}
 .brand-hero p:last-child{color:var(--accent)}
