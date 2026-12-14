@@ -43,3 +43,7 @@ footer a:hover{text-decoration:underline}
 .back-button{z-index:2;display:inline-flex;align-items:center;line-height:1.4}
 .back-button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 .skip:focus{z-index:3}
+
+/* Explicit full-width centered BWS footer, including narrow screens. */
+body > footer{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;max-width:none;margin:0 auto;text-align:center}
+body > footer > p{display:block;width:100%;margin:6px auto;text-align:center}
