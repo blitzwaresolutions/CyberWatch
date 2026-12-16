@@ -8,6 +8,13 @@
 <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 <link rel="stylesheet" href="assets/css/site.css?v=20261214-black-hero">
+<style>
+/* Compact landing-page cards link to their dedicated briefing archives. */
+.desks > .desk-link { display:block; color:var(--ink); text-decoration:none; transition:border-color .2s ease; }
+.desks > .desk-link:hover { border-color:var(--accent); }
+.desks > .desk-link:hover h2 { color:var(--accent); }
+.desks > .desk-link:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -26,56 +33,31 @@
 <main id="main" class="wrap">
 <section class="intro"><h2>Connecting you to the future.</h2><p>CyberWatch covers cybersecurity incidents and major service disruptions for the general public. Recorded briefings are available on YouTube. This website is under development; no live feed is active.</p><a class="action" href="https://www.youtube.com/@blitzwaresolutions" aria-label="CyberWatch on YouTube"><i class="fab fa-youtube" aria-hidden="true" style="color:#ff3333;margin-right:.4em"></i>YouTube</a></section>
 <section aria-label="Coverage desks" class="desks"><article id="headlines" class="desk"><h2>Headline News</h2><p>Major developing cybersecurity stories.</p></article>
-<article id="national" class="desk">
+<a id="national" class="desk desk-link" href="national.html">
 <h2>National Desk</h2>
 <p>United States cybersecurity news, government and military developments.</p>
-<ul aria-label="National Desk links">
-<li><a href="https://www.youtube.com/watch?v=aqqDiW-fuQE"><i class="fab fa-youtube" aria-hidden="true"></i> CyberWatch 001 &middot; Dec 14, 2026</a></li>
-<li><a href="national.html"><i class="fas fa-book-open" aria-hidden="true"></i> Briefing &amp; Source Library</a></li>
-</ul>
-</article>
+</a>
 <article id="global" class="desk"><h2>Global Desk</h2><p>International cybersecurity news and global developments.</p></article>
-<article id="regional" class="desk">
+<a id="regional" class="desk desk-link" href="regional.html">
 <h2>Regional Desk</h2>
 <p>Geographic coverage across the United States.</p>
-<ul aria-label="Regional Desk links">
-<li><a href="https://www.youtube.com/watch?v=q2M3XpoQcXY"><i class="fab fa-youtube" aria-hidden="true"></i> Regional Desk 001 &middot; Dec 15, 2026</a></li>
-<li><a href="regional.html"><i class="fas fa-book-open" aria-hidden="true"></i> Briefing &amp; Source Library</a></li>
-</ul>
-</article>
-<article id="home" class="desk">
+</a>
+<a id="home" class="desk desk-link" href="home.html">
 <h2>Home Desk</h2>
 <p>Arkansas, Missouri, Kansas and Oklahoma.</p>
-<ul aria-label="Home Desk links">
-<li><a href="https://www.youtube.com/watch?v=fRBT-jUasM0"><i class="fab fa-youtube" aria-hidden="true"></i> Home Desk 002 &middot; Dec 15, 2026</a></li>
-<li><a href="https://www.youtube.com/watch?v=qHflDFvwFxI"><i class="fab fa-youtube" aria-hidden="true"></i> Home Desk 001 &middot; Dec 15, 2026</a></li>
-<li><a href="home.html"><i class="fas fa-book-open" aria-hidden="true"></i> Briefing &amp; Source Library</a></li>
-</ul>
-</article>
-<article id="outages" class="desk">
+</a>
+<a id="outages" class="desk desk-link" href="outages.html">
 <h2>Outage Report</h2>
 <p>Major service disruptions, regardless of attribution.</p>
-<ul aria-label="Outage Report links">
-<li><a href="https://www.youtube.com/watch?v=2E7lMxtzDzk"><i class="fab fa-youtube" aria-hidden="true"></i> Outage Report 001 &middot; Dec 15, 2026</a></li>
-<li><a href="outages.html"><i class="fas fa-book-open" aria-hidden="true"></i> Briefing &amp; Source Library</a></li>
-</ul>
-</article>
-<article id="industry" class="desk">
+</a>
+<a id="industry" class="desk desk-link" href="industry.html">
 <h2>Industry Watch</h2>
 <p>Aviation, finance, agriculture, healthcare, technology and critical infrastructure.</p>
-<ul aria-label="Industry Watch links">
-<li><a href="https://www.youtube.com/watch?v=hLlvkGGhkKQ"><i class="fab fa-youtube" aria-hidden="true"></i> Industry Watch 001 &middot; Dec 15, 2026</a></li>
-<li><a href="industry.html"><i class="fas fa-book-open" aria-hidden="true"></i> Briefing &amp; Source Library</a></li>
-</ul>
-</article>
-<article id="bigger-picture" class="desk">
+</a>
+<a id="bigger-picture" class="desk desk-link" href="bigger-picture.html">
 <h2>The Bigger Picture</h2>
 <p>Historical context, follow-ups and evidence-based analysis.</p>
-<ul aria-label="The Bigger Picture links">
-<li><a href="https://www.youtube.com/watch?v=y-fX74zYLL4"><i class="fab fa-youtube" aria-hidden="true"></i> The Bigger Picture 001 &middot; Dec 15, 2026</a></li>
-<li><a href="bigger-picture.html"><i class="fas fa-book-open" aria-hidden="true"></i> Briefing &amp; Source Library</a></li>
-</ul>
-</article></section>
+</a></section>
 <section class="intro"><h2>Editorial standards</h2><p>We distinguish confirmed attacks, suspected incidents and outages of unknown cause. Published reports include dates, sources and relevant public impact.</p></section>
 </main>
 <footer>
