@@ -17,7 +17,7 @@ Mandatory across all CyberWatch productions (updated 2026-12-18).
 - Exact synthesis input: `BlitzWare Solutions.\n\nConnecting Yoou.\nTo the future.` The elongated You and sentence break are intentional. No gain boosts, time stretching or extra inserted pauses. Do not regenerate per episode.
 - WAV SHA-256: `1ab753281bd7b2ce4fb134514e353dccfcf50eaeeb0d54d6cf4714a08a39ec0f`.
 - MP3 SHA-256: `d1a6810f6d0f8052a5d7068df01e91da6ea6cdf0f3052f73d560cbf9976c0a9c`.
-- [Original synthesis run](https://github.com/blitzwaresolutions/BlitzVoiceTTS/actions/runs/50241907909), artifact 17202072991 (expires December 25, 2026 UTC). WAV/MP3 supplied in approval chat; permanent binary repository upload not yet verified. Preserve exact master; do not substitute a fresh rendering.
+- Permanent verified binary backup: [BlitzVoiceTTS / assets/outros/michael/r5](https://github.com/blitzwaresolutions/BlitzVoiceTTS/tree/main/assets/outros/michael/r5). Original synthesis artifact 17202072991 archived without re-rendering; WAV and MP3 checksums verified by the archive workflow. Preserve the exact master; do not substitute a fresh rendering.
 - Append the approved lossless master to the original narration WAV after the dated close, then encode the complete MP3. No repeated company tagline.
 
 ### Brian — Breaking News only
