@@ -1,15 +1,26 @@
 # CyberWatch voice production template
 
-Mandatory across all CyberWatch productions (Blitz, 2026-12-17).
+Mandatory across all CyberWatch productions (updated 2026-12-18).
 
 ## Narration
 
 - **Breaking News only:** Brian (ElevenLabs voice ID `nPczCjzI2devNBz1zQrb`), model `eleven_multilingual_v2`, speed 1.05.
-- **Regular CyberWatch reports:** Mike (Michael), BlitzVoice TTS; approved Michael baseline speed 1.10. This includes National & Global, Outage Report, Home Desk, Industry Watch, The Bigger Picture / Weekly Review, and Daily Blitz unless explicitly overridden by Blitz.
+- **Regular CyberWatch reports:** Mike (Michael), BlitzVoice TTS; approved Michael baseline speed 1.10. This includes National & Global, Outage Report, Home Desk, Industry Watch, The Bigger Picture / Weekly Review, Daily Blitz, and Specials unless explicitly overridden by Blitz.
 - Set the engine-specific speed explicitly; never apply a second playback-speed adjustment. Verify the selected voice and pace before generating. Do not silently substitute Brian for Mike if BlitzVoice TTS is unavailable.
 - Delivery: natural professional news cadence, not audiobook, robotic, or sales-pitch delivery. Script approval precedes generation; audio approval precedes visual production.
 
 ## Reusable audio sign-off
+
+### Michael — approved R5 master (December 18, 2026)
+
+- Reuse `BWS_Outro_Michael_TEMPLATE_R5.wav` unchanged for all Michael productions. Approved by Blitz after listening to R5. Native Kokoro `am_michael`, speed 1.00 (main narration remains 1.10), 24 kHz mono PCM, 3.828667 seconds.
+- Exact synthesis input: `BlitzWare Solutions.\n\nConnecting Yoou.\nTo the future.` The elongated You and sentence break are intentional. No gain boosts, time stretching or extra inserted pauses. Do not regenerate per episode.
+- WAV SHA-256: `1ab753281bd7b2ce4fb134514e353dccfcf50eaeeb0d54d6cf4714a08a39ec0f`.
+- MP3 SHA-256: `d1a6810f6d0f8052a5d7068df01e91da6ea6cdf0f3052f73d560cbf9976c0a9c`.
+- [Original synthesis run](https://github.com/blitzwaresolutions/BlitzVoiceTTS/actions/runs/50241907909), artifact 17202072991 (expires December 25, 2026 UTC). WAV/MP3 supplied in approval chat; permanent binary repository upload not yet verified. Preserve exact master; do not substitute a fresh rendering.
+- Append the approved lossless master to the original narration WAV after the dated close, then encode the complete MP3. No repeated company tagline.
+
+### Brian — Breaking News only
 
 - Reference: the approved episode titled AI Assisted Cyber Attacks (identified by Blitz as having the correct delivery and pacing).
 - Spoken words: "BlitzWare Solutions. Connecting You To The Future."
